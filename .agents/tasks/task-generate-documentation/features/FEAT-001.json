@@ -1,0 +1,45 @@
+{
+  "id": "FEAT-001",
+  "type": "docs",
+  "description": "Create a comprehensive DOCUMENTATION.md file in Portuguese covering the full Countersheet Extension functionality",
+  "status": "in_progress",
+  "steps": [
+    "Create DOCUMENTATION.md at the project root (/projects/sandbox/countersheetsextension/DOCUMENTATION.md)",
+    "Write the documentation entirely in Portuguese (pt-BR)",
+    "Include the following major sections:",
+    "1. Introducao - O que e a extensao, para que serve, requisitos (Inkscape 1.1.2)",
+    "2. Instalacao - Como instalar no Mac/Linux/Windows",
+    "3. Conceitos Basicos - Explicar o fluxo: template SVG + arquivo CSV = folha de counters",
+    "4. Estrutura do Arquivo CSV - Formato geral (header + records + empty row + new header), separadores, codificacao",
+    "5. Cabecalho (Header) - Explicar cada tipo de campo: background, + (adicionar parte), @ (grupo sem retangulo), ? (opcoes mostrar/ocultar), > (copiar para verso), [atributo], [style:parte], BACK, ID",
+    "6. Registros (Records) - Primeira coluna (numero de copias), valores texto, keywords (ENDBOX, ENDROW, BACK)",
+    "7. Sistema de Repeticao - N (exato), N+ (preencher linha), N++ (preencher caixa), N+++ (preencher folha)",
+    "8. Substituicao de Texto - Como IDs no SVG mapeiam para colunas, uso de %nome% em textos, globs (*, ?)",
+    "9. Substituicao de Imagens - Como trocar imagens referenciando IDs de elementos <image>",
+    "10. Formatacao de Texto - *negrito*, /italico/, {imagem_inline}, texto multilinha com \\n",
+    "11. Counters de Dois Lados (Frente e Verso) - Como usar BACK no header e nos records, como funciona o espelhamento",
+    "12. Layout e Posicionamento - Camada cs_layout/countersheet_layout, retangulos de posicionamento, ENDBOX/ENDROW",
+    "13. Atributos SVG - Sintaxe id[atributo], id[style:propriedade], referencia com < (copiar de outro elemento), lookup de cores em defs",
+    "14. Opcoes da Interface (INX) - Todas as opcoes disponiveis na interface do Inkscape: Input, Layout, Style, Output, Debug",
+    "15. Exportacao - Bitmap individual (PNG por ID), folhas completas (PNG por DPI), PDF",
+    "16. Recursos Avancados - autonumber, camadas de background (cs_background_front/back), estilos personalizados (cs_regstyle, cs_foldstyle), valores padrao (=), multi-opcao (-?)",
+    "17. Exemplos Praticos - Mostrar exemplos CSV reais com explicacoes (nato_counters, counters-2sides, standees, textformat)",
+    "18. Resolucao de Problemas - Problemas comuns e solucoes",
+    "Base the documentation on the actual source code analysis: countersheet.py classes and logic, countersheet.inx parameters, doc/countersheet_csv_format_reference.txt, and the template/test CSV files"
+  ],
+  "acceptance_criteria": [
+    "DOCUMENTATION.md exists at the project root",
+    "Written entirely in Portuguese (pt-BR)",
+    "Covers all major features: CSV format, text/image substitution, two-sided counters, layout, attributes, text markup, repeat modifiers, export options",
+    "Includes practical CSV examples based on the real template files in the project",
+    "Is well-structured with clear headings and table of contents",
+    "Is detailed enough for a new user to understand and use the extension without needing other sources"
+  ],
+  "verification": [
+    "Check that /projects/sandbox/countersheetsextension/DOCUMENTATION.md exists and is non-empty",
+    "Verify the file is written in Portuguese",
+    "Verify it contains sections covering all major features"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}
